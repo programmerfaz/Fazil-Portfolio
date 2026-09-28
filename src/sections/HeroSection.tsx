@@ -1,6 +1,7 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion';
 import { useMemo } from 'react';
-import { ChevronDown, Mail } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, Mail } from 'lucide-react';
+import siyahaLogo from '../assets/siyaha-logo.png';
 import { ContactButton } from '../components/ContactButton';
 import { HeroCodingPortrait } from '../components/HeroCodingPortrait';
 import { HeroQuickLinks } from '../components/HeroQuickLinks';
@@ -61,6 +62,37 @@ const mobileNameTaglineVariants: Variants = {
     transition: { duration: 0.7, ease: smoothEase },
   },
 };
+
+function HeroSeniorProject({ className = '' }: { className?: string }) {
+  return (
+    <a
+      href="https://www.siyahabh.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`group inline-flex max-w-full items-center gap-3 rounded-2xl border border-[var(--surface-border-subtle)] bg-[color-mix(in_srgb,var(--surface-accent)_6%,transparent)] py-2 pl-2 pr-3.5 text-left backdrop-blur-sm transition-colors duration-200 hover:border-[#48E5C2]/60 hover:bg-[color-mix(in_srgb,var(--surface-accent)_10%,transparent)] ${className}`}
+    >
+      <img
+        src={siyahaLogo}
+        alt="Siyaha BH logo"
+        className="h-9 w-9 shrink-0 rounded-xl bg-white object-contain p-0.5"
+        draggable={false}
+      />
+      <span className="min-w-0">
+        <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-[#48E5C2]">
+          Senior project
+        </span>
+        <span className="block text-sm leading-snug text-[color-mix(in_srgb,var(--surface-accent)_88%,transparent)]">
+          Siyaha BH — AI &amp; AR tourism app for Bahrain
+        </span>
+      </span>
+      <ArrowUpRight
+        className="h-4 w-4 shrink-0 text-[var(--surface-accent-muted)] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#48E5C2]"
+        strokeWidth={2}
+        aria-hidden
+      />
+    </a>
+  );
+}
 
 function HeroEmailLink({ className = '', align = 'center' }: { className?: string; align?: 'center' | 'start' }) {
   return (
@@ -257,6 +289,7 @@ export function HeroSection() {
           <p className="max-w-md text-pretty text-sm font-light leading-relaxed text-[color-mix(in_srgb,var(--surface-accent)_72%,transparent)] [text-shadow:0_1px_12px_rgba(12,12,12,0.9)]">
             {PROFILE.tagline}
           </p>
+          <HeroSeniorProject />
           <ContactButton variant="dark" href="#contact" />
         </motion.div>
       </div>
@@ -321,6 +354,7 @@ export function HeroSection() {
             <p className="relative mt-3 text-pretty text-base font-light leading-relaxed text-[color-mix(in_srgb,var(--surface-accent)_88%,transparent)] xl:text-[1.05rem]">
               {PROFILE.tagline}
             </p>
+            <HeroSeniorProject className="relative mt-4" />
           </div>
 
           <div className="relative z-[2]">
