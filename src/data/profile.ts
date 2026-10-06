@@ -26,7 +26,7 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/fazil-shahbaz-5278a1325/',
   githubUrl: 'https://github.com/programmerfaz',
   githubReposUrl: 'https://github.com/programmerfaz?tab=repositories',
-  cvUrl: 'https://drive.google.com/file/d/1tCr1g6v7kmu8JxMlUrQbDcwPHWSkMwaX/view?usp=sharing',
+  cvUrl: 'https://drive.google.com/file/d/13gujEKBfYm9ibY9orSfNL8hXpIr8FT10/view?usp=sharing',
   university: 'University of Bahrain',
   degree: 'BSc. Computer Science',
   educationPeriod: '2022 – Dec 2026',
