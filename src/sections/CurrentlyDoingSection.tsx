@@ -57,7 +57,7 @@ export function CurrentlyDoingSection() {
             className="mx-auto mt-4 max-w-lg text-pretty font-light leading-relaxed text-[#D7E2EA]/55"
             style={{ fontSize: 'clamp(0.8rem, 1.5vw, 0.95rem)' }}
           >
-            Backend internship at SYNTECXHUB, wrapping Seen training, and shipping agents in Orchestrate.
+            Selected for the Huawei Bahrain National ICT Competition, plus completed internships at SYNTECXHUB and Seen Solution.
           </p>
         </motion.div>
 

@@ -1,7 +1,7 @@
-import syntecxOfferImg from '../assets/syntecxhub-offer-letter.png';
+import huaweiImg from '../assets/huawei.jpeg';
+import syntecxhubCertImg from '../assets/syntecxhub-certificate.png';
+import syntecxhubCertPdf from '../assets/Fazil_Hakim_Certificate_syntecxhub.pdf';
 import seenCompletionImg from '../assets/seen-training-completion.png';
-import orchestrateAugCertImg from '../assets/32516528_image.png';
-import offerLetterPdf from '../assets/Offer_Letter_Fazil_Hakim.pdf';
 import type { CarouselItem } from '../components/BoxCarousel';
 
 export type CurrentlyDoingItem = {
@@ -21,16 +21,28 @@ export type CurrentlyDoingItem = {
 /** Recent focus — last ~3 months. Edit here when priorities change. */
 export const CURRENTLY_DOING: readonly CurrentlyDoingItem[] = [
   {
-    period: 'Now · Sep 2026',
-    title: 'Backend Intern at SYNTECXHUB',
+    period: 'Dec 2026',
+    title: 'Huawei ICT Competition — National Round',
     detail:
-      'Started a remote Virtual Internship in Backend Development at SYNTECXHUB (from 9 Sep 2026) — real-world backend projects, portfolio work, and a completion certificate on finish.',
-    status: 'Interning',
-    image: syntecxOfferImg,
-    imageAlt: 'SYNTECXHUB Backend Development internship offer letter for Fazil Hakim',
+      'Selected for the 2026–2027 Huawei Bahrain National Level ICT Competition representing University of Bahrain (1st & 2nd December 2026).',
+    status: 'National Round',
+    image: huaweiImg,
+    imageAlt: 'Certificate of Participation for Fazil Hakim in the 2026–2027 Huawei Bahrain National Level ICT Competition',
     imageFit: 'contain',
-    href: offerLetterPdf,
-    hrefLabel: 'View offer letter (PDF)',
+    href: huaweiImg,
+    hrefLabel: 'View certificate',
+  },
+  {
+    period: 'Sep – Oct 2026',
+    title: 'SYNTECXHUB — Backend Internship',
+    detail:
+      'Completed the Backend Development Internship Program at SYNTECXHUB (9 September – 9 October 2026) with a verified Certificate of Internship.',
+    status: 'Completed',
+    image: syntecxhubCertImg,
+    imageAlt: 'SYNTECXHUB Certificate of Internship in Backend Development for Fazil Hakim',
+    imageFit: 'contain',
+    href: syntecxhubCertPdf,
+    hrefLabel: 'View internship certificate (PDF)',
   },
   {
     period: 'Completed · 6 Sep 2026',
@@ -43,15 +55,6 @@ export const CURRENTLY_DOING: readonly CurrentlyDoingItem[] = [
     imageFit: 'contain',
     href: seenCompletionImg,
     hrefLabel: 'View completion certificate',
-  },
-  {
-    period: 'August 2026',
-    title: 'Orchestrate — August',
-    detail:
-      'Took part in the August 2026 Orchestrate — built and deployed an AI agent. Final rank #632 of 1,983.',
-    status: 'Rank #632',
-    image: orchestrateAugCertImg,
-    imageAlt: 'HackerRank Orchestrate August 2026 certificate — final rank #632 of 1,983',
   },
 ];
 
